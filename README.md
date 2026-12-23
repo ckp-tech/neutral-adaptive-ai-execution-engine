@@ -2,7 +2,7 @@
 
 AAEE is a general-purpose adaptive AI execution engine. It decomposes a user objective into subtasks where useful, plans their execution, selects an appropriate model and reasoning effort for each inference task, verifies results and renders the requested deliverable. It chooses when ordinary computation is sufficient, when inference is justified and how to correct failures within the user's authority, quality requirements and budget.
 
-**Current stage · G0 · Design review 01 · Draft v0.1 · 23 December 2026**
+**Current stage · G0 · Design review 01 · Product vision v0.2 (draft) · 23 December 2026**
 
 This repository's `main` branch is the source of truth for the neutral design. All ten architecture decisions are proposed. The roadmap awaits joint review. Implementation, tests, live inference and deployment remain on hold.
 
@@ -14,12 +14,12 @@ This repository's `main` branch is the source of truth for the neutral design. A
 
 ## Start here
 
-Review [the design options](docs/01-design-options.md) first. Then use [the worked example](docs/04-architecture.md#6-worked-design-review) to decide how the engine should respond when it can verify a discrepancy but cannot establish its cause.
+The current review covers [Product Vision v0.2](docs/02-vision.md). Start with [the two requests](docs/02-vision.md#what-the-requester-experiences) and consider [D1 and D2](docs/02-vision.md#decisions-for-this-review). What counts as success, and which decisions may a worker make independently?
 
 | Document | Review question |
 | --- | --- |
 | [01 · Design options](docs/01-design-options.md) | Which AI patterns and software choices solve a demonstrated need? |
-| [02 · Product vision](docs/02-vision.md) | What qualifies as a successful objective? |
+| [02 · Product vision](docs/02-vision.md) | What qualifies as success, and where does autonomy end? |
 | [03 · Architecture decision records](docs/03-adrs.md) | Which proposals should we accept, revise or defer? |
 | [04 · Architecture](docs/04-architecture.md) | Who controls the plan, budget, execution and acceptance? |
 | [05 · Behavioral specification](docs/05-specification.md) | What must stay true during failures, retries and cancellation? |

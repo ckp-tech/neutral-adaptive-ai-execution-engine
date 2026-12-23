@@ -1,11 +1,11 @@
 # AAEE • 06 / Review roadmap and decision log
 23 December 2026 · Round 01 · Proposed sequence, awaiting joint review
 
-**Current position** — Design exploration within G0. No gate passed. No implementation, experiments, repository reconciliation or deployment authorized by this review.
+**Current position** — G0 · Review A — Purpose and autonomy. [Product Vision v0.2](02-vision.md) is ready for joint review. No gate passed. No implementation, experiments, repository reconciliation or deployment authorized by this review.
 
 ## Start here
 
-Read 01 for the comparison and 02 for the proposed product promise. Challenge the following choices before spending time on software versions.
+Use [01 · Design options](01-design-options.md) for the comparison and [02 · Product vision](02-vision.md#decisions-for-this-review) for the proposed product promise. Review D1 and D2 first. D4 belongs to review B and D3 to review C.
 
 | Decision | Recommendation | Consequence of choosing otherwise |
 |---|---|---|
@@ -14,7 +14,7 @@ Read 01 for the comparison and 02 for the proposed product promise. Challenge th
 | D3. What is the first operating envelope? | Single trusted administrative domain, one coordinator, scoped inputs, no external writes. Preserve future ports. | Multiple independent hosts or external effects move distributed recovery and reconciliation into the first design. |
 | D4. What justifies more intelligence? | Explicit adequacy rules initially, escalation on diagnosed failure, review when evidence is insufficient. | Predictive routing at launch requires representative labels and a trusted cost and quality model earlier. |
 
-**My recommendation for the first discussion** — Resolve D1 and D2 together using the reconciliation example in 04. If a user asks for a proven cause and the notes only confirm a revision, should AAEE block, request evidence or return a partial? Proposed answer: request the missing evidence if available, then block at expiry unless partial delivery was expressly permitted. An agent cannot quietly weaken the question.
+**Review A discussion** — Compare [the two requests in the vision](02-vision.md#what-the-requester-experiences) with [the worked design example](04-architecture.md#6-worked-design-review). If the user requires proof of a cause, what should happen when the only available source confirms a revision? Who may authorize access to another source?
 
 ## Iteration sequence
 
@@ -54,5 +54,6 @@ No automatic transition follows review E. The owner must separately open impleme
 - Prior target architecture retained as historical context. Its deployment choices are outside the neutral decision set.
 - Current owner instruction takes precedence over automatic progression in the master prompt.
 - Round 01 proposes N01–N10 and R01–R13. All are open. No approval is inferred.
+- 23 December 2026 · Review A — [Product Vision v0.2](02-vision.md) expands the existing 02 document with examples of completion, worker autonomy, adaptation and outcome measurement. D1 and D2 remain open. The README and this log point to the draft. The review sequence and implementation hold are unchanged.
 
 For each new round record the owner’s decision, the architect’s recommendation, the counterexample or evidence, affected documents, superseded decisions and remaining disagreement. Keep accepted items stable unless new evidence warrants reopening.
