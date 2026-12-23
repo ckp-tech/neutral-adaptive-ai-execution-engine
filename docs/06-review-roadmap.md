@@ -48,7 +48,7 @@ No automatic transition follows review E. The owner must separately open impleme
 
 ## Continuity log
 
-- Original general objective retained. Documentation-site choices classified as example-specific.
+- Owner clarification, 23 December 2026 — AAEE is general purpose. Remove the prior application-specific workload and its tool selections from the plan, including optional examples. The objective determines decomposition, per-subtask resource selection, verification and final rendering. This supersedes the earlier optional-workload wording in 01. See 02 for the revised product promise.
 - Prior target architecture retained as historical context. Its deployment choices are outside the neutral decision set.
 - Current owner instruction takes precedence over automatic progression in the master prompt.
 - Round 01 proposes N01–N10 and R01–R13. All are open. No approval is inferred.

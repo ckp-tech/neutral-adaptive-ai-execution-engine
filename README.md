@@ -1,6 +1,6 @@
 # Neutral Adaptive AI Execution Engine (AAEE)
 
-AAEE aims to turn a user objective into a verified deliverable. It chooses when ordinary computation is sufficient, when inference is justified and how to correct failures within the user's authority, quality requirements and budget.
+AAEE is a general-purpose adaptive AI execution engine. It decomposes a user objective into subtasks where useful, plans their execution, selects an appropriate model and reasoning effort for each inference task, verifies results and renders the requested deliverable. It chooses when ordinary computation is sufficient, when inference is justified and how to correct failures within the user's authority, quality requirements and budget.
 
 **Current stage · G0 · Design review 01 · Draft v0.1 · 23 December 2026**
 

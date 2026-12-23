@@ -3,9 +3,13 @@
 
 ## The promise
 
-Give the engine an outcome, evidence and constraints. It decides what work is needed, chooses the least costly adequate way to do it, and returns a usable result with evidence showing why it was accepted. When evidence, authority or resources fall short, it explains what remains unresolved.
+AAEE is a general-purpose adaptive AI execution engine. Give it a task, available inputs and constraints. It decides what work is needed, chooses the least costly adequate way to do it, and returns a usable result with evidence showing why it was accepted. When evidence, authority or resources fall short, it explains what remains unresolved.
 
 **The unit of success is one accepted objective.** A cheap first attempt that causes expensive review or incorrect downstream work can be the worse decision.
+
+## From task to deliverable
+
+The engine identifies acceptance criteria, decomposes work where useful and plans the order of execution. For each subtask it selects a suitable LLM and reasoning effort based on complexity, risk and available evidence. Exact operations can bypass inference. It reviews and verifies intermediate results, adapts the plan when necessary, then renders the requested output and checks it against the original objective.
 
 ## Who relies on it
 

@@ -1,14 +1,24 @@
 # AAEE • 01 / Design options
 23 December 2026 · Neutral design review 01 · Proposed · Desk research only
 
+## Product scope
+
+AAEE is a general-purpose adaptive AI execution engine. A requester specifies the desired result and constraints. The engine derives the work from the request. No application, workflow or output format is predefined.
+
+1. Identify the required outputs and how to verify them.
+2. Decompose the objective into independently checkable subtasks when useful. Plan their dependencies, execution order and opportunities for parallelism.
+3. Assess each subtask’s complexity, uncertainty, domain knowledge, context needs, risk and verifiability. Select a suitable LLM and supported reasoning effort for that attempt, or use an exact computation where sufficient.
+4. Execute within the authorized scope. Review each result against its criteria and verify it with evidence. Correct the cause of failures, change strategy or revise the plan within limits.
+5. Assemble and render the requested output. Check the delivered form against the original objective, including completeness and consistency. Report unresolved requirements explicitly.
+
 **Decision to make first** — Who decides whether more intelligence is justified? The planner can suggest work, the allocator selects eligible strategies, and an independent acceptance rule determines whether more work is needed. A single framework owning all three makes it difficult to tell whether the plan, resource choice or acceptance judgment failed.
 
 ## What survives from earlier work
 
 | Source reviewed | Retain | Change for this review |
 |---|---|---|
-| Adaptive-AI-Engine-prompt.txt, especially §§2–8, 12 | Dynamic decomposition, reasoning effort as a separate decision, empirical comparison | The documentation website becomes an optional workload. No obligatory research → code → writing chain. |
-| AAEE-ADRs.md, 21 Dec, ADR-001–008 | Separate UI, orchestration, routing, workers, evaluation and output | The eight proposed tools served that workload. Reassess individually below. |
+| Adaptive-AI-Engine-prompt.txt, especially §§2–8, 12 | Dynamic decomposition, reasoning effort as a separate decision, empirical comparison | Derive each task graph and output contract from the objective. |
+| AAEE-ADRs.md, 21 Dec, ADR-001–008 | Separate UI, orchestration, routing, workers, evaluation and output | Evaluate tools only against responsibilities shared across tasks. |
 | AAEE-AWS-Architecture.md §§5–6 and AAEE-AWS-ADRs.md 001–018 | Filtering before ranking, atomic reservation, attribution, bounded recovery, optional memory | Preserve behavior. Defer identity, hosting, workflow, storage and transport bindings. |
 | AAEE-AWS-Master-Prompt.md, v3 offline companion and AAEE-OFFLINE-DELIVERY-BASELINE.md, 22 Dec | Deliverable acceptance, versioned evidence, separate forecast from measured rework | Prior package lists are plans. No inference about present code completeness. |
 | Attached neutral master prompt 1.0, §§4, 7–12, 18 and current owner direction | General engine, portable semantics, eventual G0–G6 | Design review only. All implementation, execution and validation remain closed. |
@@ -42,18 +52,15 @@ The comparison unit is a responsibility. Comparing a workflow runtime with a mod
 
 | Responsibility | Candidate and strongest case | Limitation and disposition |
 |---|---|---|
-| Interaction | [Streamlit](https://docs.streamlit.io/) for operator inspection | Optional UI. Prefer a goal/status/result contract first so session lifecycle cannot own execution. |
 | Local control | [Python 3.13 graphlib](https://docs.python.org/3.13/library/graphlib.html) with [asyncio](https://docs.python.org/3.13/library/asyncio-task.html) for graph ordering and bounded coordination | Prefer as reference candidate. We must own persistent claims, recovery and cancellation. Async cancellation provides no isolation for untrusted code. |
 | Graph framework | [LangGraph](https://docs.langchain.com/oss/python/langgraph/durable-execution) for checkpoints, interrupts and resumption | Strongest competing design. Adopt if it removes recovery complexity while preserving a single authority for reservations and acceptance. Duplicate checkpoint and ledger ownership is the central risk. |
 | Distributed workflow | [Temporal](https://docs.temporal.io/) for long-running cross-worker recovery | Defer service operation and replay constraints until multi-host durability is required. Planning and routing remain AAEE responsibilities. |
 | Agent runtime | [Pydantic AI](https://ai.pydantic.dev/agents/) for typed agent interaction, [Strands](https://strandsagents.com/latest/documentation/docs/user-guide/concepts/agents/agent-loop/) for model–tool loops | Optional worker adapters. Require visibility and authorization before each nested call. Prefer a single explicit invocation where sufficient. |
 | Routing | [NeMo Switchyard](https://github.com/NVIDIA-NeMo/Switchyard) for routing model traffic | Reopen earlier ADR-003. It could serve eligible requests. AAEE must still decide whether inference is needed, what failure warrants another attempt and whether the goal passed. Avoid hidden rerouting. |
 | Provider adapter | [LiteLLM](https://docs.litellm.ai/docs/) for multiple API mappings | Defer until provider diversity warrants it. Require faithful parameter mapping, actual identity, usage and no unaccounted retries. |
-| Research | [GPT Researcher](https://docs.gptr.dev/) for source discovery and synthesis | Optional capability. External access, source rights and citation verification require independent policy. |
-| Coding | [Aider](https://aider.chat/docs/usage) for scoped edits | Optional isolated worker. File access and modification authority require explicit scope and diff review. |
 | Validation | [Pydantic v2 strict mode](https://docs.pydantic.dev/latest/concepts/strict_mode/) and [JSON Schema 2020-12](https://json-schema.org/draft/2020-12) | Prefer explicit wire schemas plus strict local parsing. Check format and coercion differences. Graph coverage and authority still require semantic checks. |
 | Evaluation | [DeepEval](https://deepeval.com/docs/metrics-introduction) for reusable metric experiments | Optional offline comparison. Prefer exact validators where possible. Judge drift and false acceptance require labeled review. |
-| Delivery | [Docusaurus](https://docusaurus.io/docs/) for a requested website | Renderer only. Default to assembly according to the requested output contract. |
+| Delivery | Format-specific renderers behind a common output contract | Select by requested format. Verify the rendered result against the original criteria. Defer specific libraries until output requirements are known. |
 | State | [SQLite](https://www.sqlite.org/lang_transaction.html) for single-host transactions, [PostgreSQL](https://www.postgresql.org/docs/17/explicit-locking.html) for concurrent writers | Prefer SQLite for one coordinator. Single writer can delay admission. Revisit on sustained lock contention or multiple hosts. |
 | Artifact bytes | Local immutable files versus database blobs | Files allow large outputs but need orphan recovery. Prefer files plus transactional references. Blobs simplify atomicity for small bounded payloads. |
 | Observability | [OpenTelemetry](https://opentelemetry.io/docs/what-is-opentelemetry/) for portable correlation | Prefer compatible fields. Defer exporters. Sampled traces cannot replace the durable ledger. |
