@@ -18,6 +18,8 @@ Read 01 for the comparison and 02 for the proposed product promise. Challenge th
 
 ## Iteration sequence
 
+![How we review and revise the design](diagrams/03-review.svg)
+
 | Review | Depends on | Work and disagreement to resolve | Exit evidence |
 |---|---|---|---|
 | A. Purpose and autonomy | Current draft | Review supported goals, success, partials, delegate authority and exclusions | Agreed vision and counterexamples for D1–D2 |

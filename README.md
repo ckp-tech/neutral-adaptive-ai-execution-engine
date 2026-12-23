@@ -6,6 +6,12 @@ AAEE is a general-purpose adaptive AI execution engine. It decomposes a user obj
 
 This repository's `main` branch is the source of truth for the neutral design. All ten architecture decisions are proposed. The roadmap awaits joint review. Implementation, tests, live inference and deployment remain on hold.
 
+## Visual guide
+
+![From user objective to verified output](docs/diagrams/01-engine.svg)
+
+[Execution overview](docs/diagrams/01-engine.svg) · [Intelligence allocation](docs/diagrams/02-allocate.svg) · [Design review loop](docs/diagrams/03-review.svg) · [Detailed architecture diagrams](docs/04-architecture.md)
+
 ## Start here
 
 Review [the design options](docs/01-design-options.md) first. Then use [the worked example](docs/04-architecture.md#6-worked-design-review) to decide how the engine should respond when it can verify a discrepancy but cannot establish its cause.

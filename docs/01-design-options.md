@@ -3,6 +3,8 @@
 
 ## Product scope
 
+![How AAEE selects a strategy for each subtask](diagrams/02-allocate.svg)
+
 AAEE is a general-purpose adaptive AI execution engine. A requester specifies the desired result and constraints. The engine derives the work from the request. No application, workflow or output format is predefined.
 
 1. Identify the required outputs and how to verify them.

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" role="img" aria-labelledby="title desc">
+<title id="title">How we review and revise the design</title><desc id="desc">Each stage moves through a proposal, review and decision. Revisions return to the proposal. Approval of the roadmap does not authorize execution.</desc>
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#465d78"/></marker>
+<marker id="back" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#b45309"/></marker>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#142943}
+.head{font-size:40px;font-weight:700;fill:white}
+.tag{font-size:18px;font-weight:700;letter-spacing:2px;fill:#8ee7dc}
+.name{font-size:25px;font-weight:700}
+.detail{font-size:20px;fill:#374b65}
+.label{font-size:18px;font-weight:700}
+.flow,.retry{fill:none;stroke:#465d78;stroke-width:3;stroke-linejoin:round;marker-end:url(#arrow)}
+.retry{stroke:#b45309;stroke-dasharray:8 6;marker-end:url(#back)}
+</style>
+</defs>
+<rect width="1440" height="810" fill="#f6f8fc"/>
+<path fill="#102742" d="M0 0H1440V126H0Z"/>
+<text x="54" y="39" class="tag">AAEE  /  DESIGN REVIEW     •     03</text>
+<text x="52" y="94" class="head">How we review and revise the design</text>
+<text x="1385" y="78" text-anchor="end" class="tag">PROPOSED</text>
+<g transform="translate(52 170)"><rect width="390" height="110" rx="16" stroke="#3265c8" stroke-width="2" fill="#eaf1ff"/><text x="195" y="50" class="name" text-anchor="middle" style="fill:#3265c8">Propose a design</text><text x="195" y="82" class="detail" text-anchor="middle">Research options and trade-offs</text></g>
+<g transform="translate(525 170)"><rect width="390" height="110" rx="16" stroke="#08796e" stroke-width="2" fill="#dcf7f3"/><text x="195" y="50" class="name" text-anchor="middle" style="fill:#08796e">Review together</text><text x="195" y="82" class="detail" text-anchor="middle">Challenge assumptions and gaps</text></g>
+<g transform="translate(998 170)"><rect width="390" height="110" rx="16" stroke="#207746" stroke-width="2" fill="#e5f6e9"/><text x="195" y="50" class="name" text-anchor="middle" style="fill:#207746">Do we agree?</text><text x="195" y="82" class="detail" text-anchor="middle">Check evidence and consequences</text></g>
+<g transform="translate(525 355)"><rect width="390" height="110" rx="16" stroke="#b45309" stroke-width="2" fill="#fff1dc"/><text x="195" y="50" class="name" text-anchor="middle" style="fill:#b45309">Revise the proposal</text><text x="195" y="82" class="detail" text-anchor="middle">Address the open questions</text></g>
+<g transform="translate(998 355)"><rect width="390" height="110" rx="16" stroke="#08796e" stroke-width="2" fill="#dcf7f3"/><text x="195" y="50" class="name" text-anchor="middle" style="fill:#08796e">Record the decision</text><text x="195" y="82" class="detail" text-anchor="middle">Update GitHub and related ADRs</text></g>
+<path class="flow" d="M442 225H522"/>
+<path class="flow" d="M915 225H995"/>
+<path class="flow" d="M1193 280V352"/>
+<path class="flow" d="M1193 465V504"/><path class="retry" d="M998 259H955V410H918"/>
+<path class="retry" d="M525 410H247V283"/><text x="1210" y="323" class="label">Yes</text><text x="943" y="326" text-anchor="end" class="label" style="fill:#994509">No</text>
+<rect x="52" y="508" width="1336" height="201" rx="18" fill="#eaf1ff" stroke="#3265c8" stroke-width="2"/>
+<text x="80" y="550" class="name">Repeat for each review stage</text>
+<rect x="80" y="574" width="192" height="54" rx="10" fill="white"/><text x="176" y="608" class="detail" text-anchor="middle">1. Vision</text><rect x="297" y="574" width="192" height="54" rx="10" fill="white"/><text x="393" y="608" class="detail" text-anchor="middle">2. AI patterns</text><rect x="514" y="574" width="192" height="54" rx="10" fill="white"/><text x="610" y="608" class="detail" text-anchor="middle">3. Frameworks</text><rect x="731" y="574" width="192" height="54" rx="10" fill="white"/><text x="827" y="608" class="detail" text-anchor="middle">4. Architecture</text><rect x="948" y="574" width="192" height="54" rx="10" fill="white"/><text x="1044" y="608" class="detail" text-anchor="middle">5. Specifications</text><rect x="1165" y="574" width="192" height="54" rx="10" fill="white"/><text x="1261" y="608" class="detail" text-anchor="middle">6. Roadmap</text>
+<text x="80" y="678" class="detail">Once the roadmap is agreed, implementation and testing still require separate authorization.</text>
+<path d="M52 741H1388" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="68" cy="775" r="9" fill="#3265c8"/><text x="88" y="782" class="detail">Planning</text>
+<circle cx="340" cy="775" r="9" fill="#7747bd"/><text x="360" y="782" class="detail">Resource selection</text>
+<circle cx="612" cy="775" r="9" fill="#08796e"/><text x="632" y="782" class="detail">Work</text>
+<circle cx="884" cy="775" r="9" fill="#207746"/><text x="904" y="782" class="detail">Verification</text>
+<circle cx="1156" cy="775" r="9" fill="#b45309"/><text x="1176" y="782" class="detail">Revision or stop</text>
+</svg>

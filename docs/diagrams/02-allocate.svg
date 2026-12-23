@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" role="img" aria-labelledby="title desc">
+<title id="title">How AAEE selects a strategy for each subtask</title><desc id="desc">Only one eligible strategy runs per attempt. Exact methods bypass inference. Model categories are examples, not fixed tiers.</desc>
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#465d78"/></marker>
+<marker id="back" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#b45309"/></marker>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#142943}
+.head{font-size:40px;font-weight:700;fill:white}
+.tag{font-size:18px;font-weight:700;letter-spacing:2px;fill:#8ee7dc}
+.name{font-size:25px;font-weight:700}
+.detail{font-size:20px;fill:#374b65}
+.label{font-size:18px;font-weight:700}
+.flow,.retry{fill:none;stroke:#465d78;stroke-width:3;stroke-linejoin:round;marker-end:url(#arrow)}
+.retry{stroke:#b45309;stroke-dasharray:8 6;marker-end:url(#back)}
+</style>
+</defs>
+<rect width="1440" height="810" fill="#f6f8fc"/>
+<path fill="#102742" d="M0 0H1440V126H0Z"/>
+<text x="54" y="39" class="tag">AAEE  /  DESIGN REVIEW     •     02</text>
+<text x="52" y="94" class="head">How AAEE selects a strategy for each subtask</text>
+<text x="1385" y="78" text-anchor="end" class="tag">PROPOSED</text>
+<g transform="translate(52 160)"><rect width="390" height="110" rx="16" stroke="#3265c8" stroke-width="2" fill="#eaf1ff"/><text x="195" y="50" class="name" text-anchor="middle" style="fill:#3265c8">Profile the subtask</text><text x="195" y="82" class="detail" text-anchor="middle">Complexity, context, risk, quality</text></g>
+<g transform="translate(525 160)"><rect width="390" height="110" rx="16" stroke="#7747bd" stroke-width="2" fill="#f3edff"/><text x="195" y="50" class="name" text-anchor="middle" style="fill:#7747bd">Filter allowed options</text><text x="195" y="82" class="detail" text-anchor="middle">Access, capability, time and cost</text></g>
+<g transform="translate(998 160)"><rect width="390" height="110" rx="16" stroke="#7747bd" stroke-width="2" fill="#f3edff"/><text x="195" y="50" class="name" text-anchor="middle" style="fill:#7747bd">Select one strategy</text><text x="195" y="82" class="detail" text-anchor="middle">Prefer exact work when sufficient</text></g>
+<g transform="translate(52 355)"><rect width="307" height="110" rx="16" stroke="#08796e" stroke-width="2" fill="#dcf7f3"/><text x="153.5" y="50" class="name" text-anchor="middle" style="fill:#08796e">Exact method</text><text x="153.5" y="82" class="detail" text-anchor="middle">Calculate or transform</text></g>
+<g transform="translate(395 355)"><rect width="307" height="110" rx="16" stroke="#7747bd" stroke-width="2" fill="#f3edff"/><text x="153.5" y="50" class="name" text-anchor="middle" style="fill:#7747bd">Lightweight LLM</text><text x="153.5" y="82" class="detail" text-anchor="middle">Bounded interpretation</text></g>
+<g transform="translate(738 355)"><rect width="307" height="110" rx="16" stroke="#7747bd" stroke-width="2" fill="#f3edff"/><text x="153.5" y="50" class="name" text-anchor="middle" style="fill:#7747bd">Specialist LLM</text><text x="153.5" y="82" class="detail" text-anchor="middle">Domain expertise</text></g>
+<g transform="translate(1081 355)"><rect width="307" height="110" rx="16" stroke="#7747bd" stroke-width="2" fill="#f3edff"/><text x="153.5" y="50" class="name" text-anchor="middle" style="fill:#7747bd">Reasoning LLM</text><text x="153.5" y="82" class="detail" text-anchor="middle">Complex dependencies</text></g>
+<g transform="translate(52 545)"><rect width="390" height="110" rx="16" stroke="#08796e" stroke-width="2" fill="#dcf7f3"/><text x="195" y="50" class="name" text-anchor="middle" style="fill:#08796e">Reserve and execute</text><text x="195" y="82" class="detail" text-anchor="middle">Enforce limits on every attempt</text></g>
+<g transform="translate(525 545)"><rect width="390" height="110" rx="16" stroke="#207746" stroke-width="2" fill="#e5f6e9"/><text x="195" y="50" class="name" text-anchor="middle" style="fill:#207746">Verify the result</text><text x="195" y="82" class="detail" text-anchor="middle">Check against the task contract</text></g>
+<g transform="translate(998 545)"><rect width="390" height="110" rx="16" stroke="#207746" stroke-width="2" fill="#e5f6e9"/><text x="195" y="50" class="name" text-anchor="middle" style="fill:#207746">Accept the output</text><text x="195" y="82" class="detail" text-anchor="middle">Release dependent tasks</text></g>
+<path class="flow" d="M442 215H522"/>
+<path class="flow" d="M915 215H995"/>
+<path class="flow" d="M1193 270V310H205V352"/>
+<path class="flow" d="M548 310V352"/>
+<path class="flow" d="M891 310V352"/>
+<path class="flow" d="M1193 310H1234V352"/>
+<path class="flow" d="M1234 465V505H247V542"/>
+<path class="flow" d="M205 465V505H247V542"/>
+<path class="flow" d="M548 465V505H247V542"/>
+<path class="flow" d="M891 465V505H247V542"/>
+<path class="flow" d="M442 600H522"/>
+<path class="flow" d="M915 600H995"/><text x="55" y="295" class="label" style="fill:#994509">No eligible strategy? Request review or stop.</text><text x="957" y="589" class="label" text-anchor="middle">Pass</text><path class="retry" d="M720 655V695H755"/><text x="54" y="702" class="detail">Choose reasoning effort only when the model supports it.</text><text x="770" y="702" class="label" style="fill:#994509">If the check fails, diagnose before retrying or stopping.</text>
+<path d="M52 741H1388" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="68" cy="775" r="9" fill="#3265c8"/><text x="88" y="782" class="detail">Planning</text>
+<circle cx="340" cy="775" r="9" fill="#7747bd"/><text x="360" y="782" class="detail">Resource selection</text>
+<circle cx="612" cy="775" r="9" fill="#08796e"/><text x="632" y="782" class="detail">Work</text>
+<circle cx="884" cy="775" r="9" fill="#207746"/><text x="904" y="782" class="detail">Verification</text>
+<circle cx="1156" cy="775" r="9" fill="#b45309"/><text x="1176" y="782" class="detail">Revision or stop</text>
+</svg>

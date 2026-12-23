@@ -9,6 +9,8 @@ AAEE is a general-purpose adaptive AI execution engine. Give it a task, availabl
 
 ## From task to deliverable
 
+![From user objective to verified output](diagrams/01-engine.svg)
+
 The engine identifies acceptance criteria, decomposes work where useful and plans the order of execution. For each subtask it selects a suitable LLM and reasoning effort based on complexity, risk and available evidence. Exact operations can bypass inference. It reviews and verifies intermediate results, adapts the plan when necessary, then renders the requested output and checks it against the original objective.
 
 ## Who relies on it

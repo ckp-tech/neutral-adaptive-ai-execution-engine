@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" role="img" aria-labelledby="title desc">
+<title id="title">From user objective to verified output</title><desc id="desc">Read the top row left to right, the second right to left, then the final row left to right. Failed checks trigger bounded correction or a stop.</desc>
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#465d78"/></marker>
+<marker id="back" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#b45309"/></marker>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#142943}
+.head{font-size:40px;font-weight:700;fill:white}
+.tag{font-size:18px;font-weight:700;letter-spacing:2px;fill:#8ee7dc}
+.name{font-size:25px;font-weight:700}
+.detail{font-size:20px;fill:#374b65}
+.label{font-size:18px;font-weight:700}
+.flow,.retry{fill:none;stroke:#465d78;stroke-width:3;stroke-linejoin:round;marker-end:url(#arrow)}
+.retry{stroke:#b45309;stroke-dasharray:8 6;marker-end:url(#back)}
+</style>
+</defs>
+<rect width="1440" height="810" fill="#f6f8fc"/>
+<path fill="#102742" d="M0 0H1440V126H0Z"/>
+<text x="54" y="39" class="tag">AAEE  /  DESIGN REVIEW     •     01</text>
+<text x="52" y="94" class="head">From user objective to verified output</text>
+<text x="1385" y="78" text-anchor="end" class="tag">PROPOSED</text>
+<g transform="translate(54 160)"><rect width="382" height="110" rx="16" stroke="#3265c8" stroke-width="2" fill="#eaf1ff"/><text x="191" y="50" class="name" text-anchor="middle" style="fill:#3265c8">01   Understand the goal</text><text x="191" y="82" class="detail" text-anchor="middle">Inputs, constraints and success</text></g>
+<g transform="translate(528 160)"><rect width="382" height="110" rx="16" stroke="#3265c8" stroke-width="2" fill="#eaf1ff"/><text x="191" y="50" class="name" text-anchor="middle" style="fill:#3265c8">02   Decompose the work</text><text x="191" y="82" class="detail" text-anchor="middle">One task or linked subtasks</text></g>
+<g transform="translate(1002 160)"><rect width="382" height="110" rx="16" stroke="#3265c8" stroke-width="2" fill="#eaf1ff"/><text x="191" y="50" class="name" text-anchor="middle" style="fill:#3265c8">03   Validate the plan</text><text x="191" y="82" class="detail" text-anchor="middle">Dependencies, access and limits</text></g>
+<g transform="translate(1002 339)"><rect width="382" height="110" rx="16" stroke="#7747bd" stroke-width="2" fill="#f3edff"/><text x="191" y="50" class="name" text-anchor="middle" style="fill:#7747bd">04   Allocate intelligence</text><text x="191" y="82" class="detail" text-anchor="middle">Exact method or model and effort</text></g>
+<g transform="translate(528 339)"><rect width="382" height="110" rx="16" stroke="#08796e" stroke-width="2" fill="#dcf7f3"/><text x="191" y="50" class="name" text-anchor="middle" style="fill:#08796e">05   Execute ready tasks</text><text x="191" y="82" class="detail" text-anchor="middle">Run independent work in parallel</text></g>
+<g transform="translate(54 339)"><rect width="382" height="110" rx="16" stroke="#207746" stroke-width="2" fill="#e5f6e9"/><text x="191" y="50" class="name" text-anchor="middle" style="fill:#207746">06   Verify each result</text><text x="191" y="82" class="detail" text-anchor="middle">Check evidence and correctness</text></g>
+<g transform="translate(54 518)"><rect width="382" height="110" rx="16" stroke="#08796e" stroke-width="2" fill="#dcf7f3"/><text x="191" y="50" class="name" text-anchor="middle" style="fill:#08796e">07   Assemble and render</text><text x="191" y="82" class="detail" text-anchor="middle">Produce the requested format</text></g>
+<g transform="translate(528 518)"><rect width="382" height="110" rx="16" stroke="#207746" stroke-width="2" fill="#e5f6e9"/><text x="191" y="50" class="name" text-anchor="middle" style="fill:#207746">08   Verify the deliverable</text><text x="191" y="82" class="detail" text-anchor="middle">Check every original requirement</text></g>
+<g transform="translate(1002 518)"><rect width="382" height="110" rx="16" stroke="#207746" stroke-width="2" fill="#e5f6e9"/><text x="191" y="50" class="name" text-anchor="middle" style="fill:#207746">09   Deliver</text><text x="191" y="82" class="detail" text-anchor="middle">Release the accepted output</text></g>
+<path class="flow" d="M436 215H525"/>
+<path class="flow" d="M910 215H999"/>
+<path class="flow" d="M1193 270V336"/>
+<path class="flow" d="M1002 394H913"/>
+<path class="flow" d="M528 394H439"/>
+<path class="flow" d="M245 449V515"/>
+<path class="flow" d="M436 573H525"/>
+<path class="flow" d="M910 573H999"/><path class="retry" d="M245 339V305H1193V336"/>
+<path class="retry" d="M719 628V666H815"/><rect x="401" y="285" width="633" height="38" rx="12" fill="#fff1dc"/><text x="718" y="311" text-anchor="middle" class="label" style="fill:#994509">Failed check → diagnose, replan or reallocate within limits</text>
+<text x="266" y="490" class="label">All required tasks pass</text>
+<text x="955" y="562" class="label" text-anchor="middle">Pass</text>
+<rect x="818" y="645" width="566" height="66" rx="12" fill="#fff1dc"/><text x="1101" y="673" text-anchor="middle" class="label" style="fill:#994509">If incomplete, repair only the affected work.</text><text x="1101" y="697" text-anchor="middle" class="detail">If blocked, report what remains unresolved.</text>
+<text x="54" y="682" class="detail">Repeat allocation and execution for each newly ready task.</text>
+<path d="M52 741H1388" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="68" cy="775" r="9" fill="#3265c8"/><text x="88" y="782" class="detail">Planning</text>
+<circle cx="340" cy="775" r="9" fill="#7747bd"/><text x="360" y="782" class="detail">Resource selection</text>
+<circle cx="612" cy="775" r="9" fill="#08796e"/><text x="632" y="782" class="detail">Work</text>
+<circle cx="884" cy="775" r="9" fill="#207746"/><text x="904" y="782" class="detail">Verification</text>
+<circle cx="1156" cy="775" r="9" fill="#b45309"/><text x="1176" y="782" class="detail">Revision or stop</text>
+</svg>
