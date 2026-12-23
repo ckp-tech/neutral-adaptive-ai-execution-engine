@@ -118,3 +118,25 @@ G0.2 · Review B · 23 December 2026 · Both proposed. These records refine the 
 **Review** — A rejected ledger input must prevent comparison while an unaffected branch remains reusable. Reopen if D2 permits delegated planning or if H1 and H5 demonstrate a benefit under equal budgets. Applies to P03–P09, P21–P26, with R02, R04, R07 and R08.
 
 The review examples are proposed acceptance criteria. No test or benchmark was conducted.
+
+## Intelligence allocation
+
+G0.3 · 23 December 2026 · Proposed · [Design and decision procedure](08-intelligence-allocation.md)
+
+### N13 • Qualify a strategy before ranking it
+
+**What** — Apply separate eligibility, adequacy and acceptance checks. Begin with an explicit versioned adequacy rule for each supported combination of task class, conditions, executor and settings.  
+**Why** — A single complexity score can hide missing evidence or an incompatible setting. A learned quality threshold requires representative data. Rules are inspectable but may reject viable strategies.  
+**Where** — The allocator filters and ranks. The evaluator checks actual evidence. An authorized reviewer handles unresolved cases.  
+**When** — Apply on every attempt, including planning and synthesis. Exact methods must also cover the full assigned task.  
+**How** — Keep declared capabilities, observations, approved rules and live authority separate. Omit unsupported optional controls. Treat unknown adequacy as insufficient for automatic selection. Use conservative cost and time slack among comparable adequate choices.  
+**Review** — The [six-candidate example](08-intelligence-allocation.md#worked-example) must distinguish unknown adequacy from denial and an absent effort field from a default setting. Revisit calibrated selection when independent evidence is sufficient. D5 and R03, R06, R11, R12 apply.
+
+### N14 • Protect completion before optional recovery
+
+**What** — Protect outstanding mandatory work and promised fallback capacity before admitting an attempt. Require fresh admission for any unpromised escalation.  
+**Why** — Expected cost cannot guarantee affordability. Reserving every possible recovery in advance would unnecessarily restrict parallel work.  
+**Where** — The allocator proposes bounded resource needs. The controller and ledger perform the atomic admission in N06.  
+**When** — On each claim, nested chargeable action and plan revision. Preserve unknown-use holds through cancellation.  
+**How** — Apply the [resource accounting rules](08-intelligence-allocation.md#resource-accounting) independently to each bounded unit. Replace forecasts with reservations without double counting. Recheck current policy and schedule feasibility. Record revocations and reconcile late usage once.  
+**Review** — Two concurrent proposals cannot both consume the same headroom. A protected final check cannot fund an optional retry. Reopen the policy if required fallback guarantees change. D6 and R04–R06, R10 apply.

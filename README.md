@@ -2,9 +2,9 @@
 
 AAEE is a general-purpose adaptive AI execution engine. It decomposes a user objective into subtasks where useful, plans their execution, selects an appropriate model and reasoning effort for each inference task, verifies results and renders the requested deliverable. It chooses when ordinary computation is sufficient, when inference is justified and how to correct failures within the user's authority, quality requirements and budget.
 
-**Current stage · G0.2 · Review B · AI design patterns (draft v0.1) · 23 December 2026**
+**Current stage · G0.3 · Intelligence allocation design (draft v0.1) · 23 December 2026**
 
-This repository's `main` branch is the source of truth for the neutral design. All twelve architecture decisions are proposed. The roadmap awaits joint review. Implementation, tests, live inference and deployment remain on hold.
+This repository's `main` branch is the source of truth for the neutral design. All fourteen architecture decisions are proposed. The roadmap awaits joint review. Implementation, tests, live inference and deployment remain on hold.
 
 ## Visual guide
 
@@ -14,9 +14,9 @@ This repository's `main` branch is the source of truth for the neutral design. A
 
 ## Start here
 
-Start with the [pattern review](docs/07-ai-design-patterns.md) and the [D4 decision diagram](docs/diagrams/09-patterns-diagnosis.svg). When a result fails a check, what evidence would justify spending more on inference?
+Start with the [intelligence allocation design](docs/08-intelligence-allocation.md) and [worked decision](docs/08-intelligence-allocation.md#worked-example). Compare the [allocation architecture](docs/diagrams/10-allocation-architecture.svg) with the [illustrative budget](docs/diagrams/11-allocation-example.svg). Review how a strategy qualifies and when AAEE must protect resources for recovery.
 
-The review includes [32 patterns](docs/07-ai-design-patterns.md#pattern-catalog), [five worked scenarios](docs/07-ai-design-patterns.md#five-paper-walkthroughs) and a [research evidence register](docs/research/pattern-evidence.md). The earlier [success and autonomy proposals](docs/02-vision.md#decisions-for-this-review) remain open.
+The [pattern catalog](docs/07-ai-design-patterns.md#pattern-catalog) and [research evidence register](docs/research/pattern-evidence.md) explain the alternatives. [D1–D6](docs/06-review-roadmap.md#start-here) remain open.
 
 | Document | Review question |
 | --- | --- |
@@ -27,6 +27,7 @@ The review includes [32 patterns](docs/07-ai-design-patterns.md#pattern-catalog)
 | [05 · Behavioral specification](docs/05-specification.md) | What must stay true during failures, retries and cancellation? |
 | [06 · Review roadmap and decision log](docs/06-review-roadmap.md) | What remains open and which decisions depend on one another? |
 | [07 · AI design patterns](docs/07-ai-design-patterns.md) | Which patterns are core, conditional or deferred, and why? |
+| [08 · Intelligence allocation engine](docs/08-intelligence-allocation.md) | Which strategy is adequate, affordable and independently verifiable? |
 
 ## How decisions become authoritative
 

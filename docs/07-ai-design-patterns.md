@@ -207,6 +207,6 @@ Keep development and held-out goals separate. Match source versions, tool access
 
 ### Handoff to G0.3
 
-The next design exercise should specify the task profile, capability and model facts, candidate filtering, effort compatibility, adequacy rules, cost and deadline estimates, reservation and diagnostic evidence. Keep the [D1 and D2 assumptions](02-vision.md#decisions-for-this-review) visible. If workers may create child plans, reopen P04–P07 and P26. If partial delivery becomes the default, reopen P17, P24 and all denominators.
+[08 · Intelligence allocation engine](08-intelligence-allocation.md) now proposes the task profile, capability and model facts, candidate filtering, effort compatibility, adequacy rules, cost and deadline estimates, reservation and diagnostic evidence. Keep the [D1 and D2 assumptions](02-vision.md#decisions-for-this-review) visible. If workers may create child plans, reopen P04–P07 and P26. If partial delivery becomes the default, reopen P17, P24 and all denominators.
 
 The proposed [N11 and N12 records](03-adrs.md#pattern-selection) capture D4 and worker coordination. Review B remains open pending discussion. Framework selection, thresholds, implementation and experiments are separate decisions.

@@ -63,6 +63,8 @@ The planner itself may need inference. It uses a restricted planning capability 
 
 ## 3. Runtime allocation
 
+[08 · Intelligence allocation engine](08-intelligence-allocation.md) expands this sequence with a task profile, adequacy rules, candidate comparison, budget arithmetic and decision records. [Open the layered diagram](diagrams/10-allocation-architecture.svg).
+
 1. Normalize obligations and check authority. If the objective is unambiguous and exactly covered, construct a one-node plan directly.
 2. Otherwise propose the smallest graph that separates independent checks, uncertainty or access. Reject missing coverage, ambiguous data references and infeasible envelopes.
 3. For each ready task, enumerate capability implementations and supported settings. Remove choices violating access, residency, modality, schema, context, tool, quality, deadline or spending rules.

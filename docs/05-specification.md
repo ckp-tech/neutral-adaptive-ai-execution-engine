@@ -76,6 +76,10 @@ Interaction operations are submit with an idempotency key, status by run, cancel
 
 Provider responses must distinguish unsupported settings, refusal, timeout, transport errors, malformed data and unknown usage. Worker boundaries must support deadline and cancellation reporting. Context reads must return authorized versioned sources. Telemetry includes run, revision, task, attempt, policy, reason, timing, usage basis and decision. Exclude raw prompts, credentials and unrestricted content. Operational traces cannot substitute for authoritative audit.
 
+## Allocation refinements under review
+
+The [G0.3 decision record](08-intelligence-allocation.md#decision-record) refines RoutingDecision and Attempt / LedgerEntry without changing their existing identifiers. Proposed [N13 and N14](03-adrs.md#intelligence-allocation) distinguish a recommendation from a live claim, and an optional recovery from a promised fallback. [Design review cases](08-intelligence-allocation.md#design-review-cases) map these refinements to existing requirements. D5 and D6 are open.
+
 ## Open specification work
 
 Quantitative limits, risk classes, admissible semantic evidence, review authority, retention, isolation guarantees, exact compatibility rules and contract schemas need review before implementation. No numeric defaults or pass thresholds have been approved.
