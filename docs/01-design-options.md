@@ -29,6 +29,8 @@ This is a document comparison. The implementation archives and current code were
 
 ## Pattern decisions
 
+This initial comparison is retained for continuity. [07 · AI design patterns](07-ai-design-patterns.md) expands the grouped patterns into 32 individual evaluations, diagrams and decision criteria. Use that review for the current proposals and [evidence](research/pattern-evidence.md).
+
 Evaluate in this order. Can the mechanism preserve authority and evidence? Does it improve a named failure mode? Is there a simpler sufficient option? What observation would change the choice? Published results motivate candidates. They supply no AAEE performance estimate.
 
 | Pattern | Benefit and fit | Cost or failure mode | Proposed use and reconsideration |

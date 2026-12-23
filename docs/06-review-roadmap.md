@@ -1,11 +1,11 @@
 # AAEE • 06 / Review roadmap and decision log
 23 December 2026 · Round 01 · Proposed sequence, awaiting joint review
 
-**Current position** — G0 · Review A — Purpose and autonomy. [Product Vision v0.2](02-vision.md) is ready for joint review. No gate passed. No implementation, experiments, repository reconciliation or deployment authorized by this review.
+**Current position** — G0.2 · Review B · [AI design pattern research and evaluation](07-ai-design-patterns.md) is ready for discussion. The owner requested this review while D1 and D2 remain open. No gate has passed. Implementation, tests, model calls and deployment remain on hold.
 
 ## Start here
 
-Use [01 · Design options](01-design-options.md) for the comparison and [02 · Product vision](02-vision.md#decisions-for-this-review) for the proposed product promise. Review D1 and D2 first. D4 belongs to review B and D3 to review C.
+Review [D4 and the five cases](07-ai-design-patterns.md#five-paper-walkthroughs) against the [vision assumptions](02-vision.md#decisions-for-this-review). Review A remains a dependency for final acceptance. D3 belongs to review C.
 
 | Decision | Recommendation | Consequence of choosing otherwise |
 |---|---|---|
@@ -13,6 +13,8 @@ Use [01 · Design options](01-design-options.md) for the comparison and [02 · P
 | D2. How much freedom does a worker have? | Permit observation-driven reasoning within a bounded task. Only the controller changes the plan, grants resources or releases results. | Delegated subplanning requires nested authority, reservation and cancellation rules before it is safe to specify. |
 | D3. What is the first operating envelope? | Single trusted administrative domain, one coordinator, scoped inputs, no external writes. Preserve future ports. | Multiple independent hosts or external effects move distributed recovery and reconciliation into the first design. |
 | D4. What justifies more intelligence? | Explicit adequacy rules initially, escalation on diagnosed failure, review when evidence is insufficient. | Predictive routing at launch requires representative labels and a trusted cost and quality model earlier. |
+
+**Review B discussion** — [N11 and N12](03-adrs.md#pattern-selection) are proposed. Should AAEE spend more on inference only when an independent check identifies a relevant deficiency or an initial risk justifies it? Which subtasks genuinely benefit from separate workers?
 
 **Review A discussion** — Compare [the two requests in the vision](02-vision.md#what-the-requester-experiences) with [the worked design example](04-architecture.md#6-worked-design-review). If the user requires proof of a cause, what should happen when the only available source confirms a revision? Who may authorize access to another source?
 
@@ -23,7 +25,7 @@ Use [01 · Design options](01-design-options.md) for the comparison and [02 · P
 | Review | Depends on | Work and disagreement to resolve | Exit evidence |
 |---|---|---|---|
 | A. Purpose and autonomy | Current draft | Review supported goals, success, partials, delegate authority and exclusions | Agreed vision and counterexamples for D1–D2 |
-| B. Pattern selection | A | Trace exact, interpretive, mixed, unsupported and uncertain-effect cases. Identify needless inference and missing evidence. | Revised pattern matrix, failure taxonomy and D4 |
+| B. Pattern selection | A for acceptance | Trace exact, interpretive, mixed, unsupported and uncertain-effect cases. Identify needless inference and missing evidence. | Revised pattern matrix, failure taxonomy and D4 |
 | C. Operating envelope and frameworks | A–B | Resolve D3. Compare controller and LangGraph on identical failure stories. Include Temporal if distributed durability is mandatory. Review provider routing versus AAEE allocation. | Named owner for each durable decision, dependency due diligence and revised ADRs |
 | D. Architecture and specification | B–C | Define contract schemas, versioning, policy, state transitions, isolation, resource units and reviewer responsibility. Reconcile diagrams with contracts. | Each mandatory requirement has a decision, owner, failure path and future acceptance criterion |
 | E. Roadmap agreement | A–D | Review unresolved risks, scope, package dependencies, effort weights and future evidence plan | Explicit shared decision on roadmap and remaining blockers |
@@ -55,5 +57,6 @@ No automatic transition follows review E. The owner must separately open impleme
 - Current owner instruction takes precedence over automatic progression in the master prompt.
 - Round 01 proposes N01–N10 and R01–R13. All are open. No approval is inferred.
 - 23 December 2026 · Review A — [Product Vision v0.2](02-vision.md) expands the existing 02 document with examples of completion, worker autonomy, adaptation and outcome measurement. D1 and D2 remain open. The README and this log point to the draft. The review sequence and implementation hold are unchanged.
+- 23 December 2026 · G0.2 — At the owner's request, Review B proceeded as research using D1 and D2 as working assumptions. [07](07-ai-design-patterns.md) proposes 12 core responsibilities, 11 conditional mechanisms and 9 deferred options. [N11 and N12](03-adrs.md#pattern-selection) are open. D4 awaits joint review. Next proposed design work is G0.3 intelligence allocation, ahead of framework selection. No implementation approval is inferred.
 
 For each new round record the owner’s decision, the architect’s recommendation, the counterexample or evidence, affected documents, superseded decisions and remaining disagreement. Keep accepted items stable unless new evidence warrants reopening.

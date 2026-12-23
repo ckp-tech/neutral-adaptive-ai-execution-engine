@@ -2,9 +2,9 @@
 
 AAEE is a general-purpose adaptive AI execution engine. It decomposes a user objective into subtasks where useful, plans their execution, selects an appropriate model and reasoning effort for each inference task, verifies results and renders the requested deliverable. It chooses when ordinary computation is sufficient, when inference is justified and how to correct failures within the user's authority, quality requirements and budget.
 
-**Current stage · G0 · Design review 01 · Product vision v0.2 (draft) · 23 December 2026**
+**Current stage · G0.2 · Review B · AI design patterns (draft v0.1) · 23 December 2026**
 
-This repository's `main` branch is the source of truth for the neutral design. All ten architecture decisions are proposed. The roadmap awaits joint review. Implementation, tests, live inference and deployment remain on hold.
+This repository's `main` branch is the source of truth for the neutral design. All twelve architecture decisions are proposed. The roadmap awaits joint review. Implementation, tests, live inference and deployment remain on hold.
 
 ## Visual guide
 
@@ -14,7 +14,9 @@ This repository's `main` branch is the source of truth for the neutral design. A
 
 ## Start here
 
-The current review covers [Product Vision v0.2](docs/02-vision.md). Start with [the two requests](docs/02-vision.md#what-the-requester-experiences) and consider [D1 and D2](docs/02-vision.md#decisions-for-this-review). What counts as success, and which decisions may a worker make independently?
+Start with the [pattern review](docs/07-ai-design-patterns.md) and the [D4 decision diagram](docs/diagrams/09-patterns-diagnosis.svg). When a result fails a check, what evidence would justify spending more on inference?
+
+The review includes [32 patterns](docs/07-ai-design-patterns.md#pattern-catalog), [five worked scenarios](docs/07-ai-design-patterns.md#five-paper-walkthroughs) and a [research evidence register](docs/research/pattern-evidence.md). The earlier [success and autonomy proposals](docs/02-vision.md#decisions-for-this-review) remain open.
 
 | Document | Review question |
 | --- | --- |
@@ -24,6 +26,7 @@ The current review covers [Product Vision v0.2](docs/02-vision.md). Start with [
 | [04 · Architecture](docs/04-architecture.md) | Who controls the plan, budget, execution and acceptance? |
 | [05 · Behavioral specification](docs/05-specification.md) | What must stay true during failures, retries and cancellation? |
 | [06 · Review roadmap and decision log](docs/06-review-roadmap.md) | What remains open and which decisions depend on one another? |
+| [07 · AI design patterns](docs/07-ai-design-patterns.md) | Which patterns are core, conditional or deferred, and why? |
 
 ## How decisions become authoritative
 

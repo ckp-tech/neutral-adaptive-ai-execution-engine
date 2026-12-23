@@ -1,7 +1,7 @@
 # AAEE • 03 / Architecture decision records
 23 December 2026 · All records proposed · Neutral series N · No implementation approval
 
-Each record describes the choice, rationale and alternative, owner, trigger, mechanism and condition for reopening. Evidence numbers refer to 01 Design Options. The records express design judgments, with no comparative runtime evidence.
+Each record describes the choice, rationale and alternative, owner, trigger, mechanism and condition for reopening. Numeric citations in N01–N10 refer to 01 Design Options. Source codes in N11–N12 refer to the [pattern evidence register](research/pattern-evidence.md). The records express design judgments, with no comparative runtime evidence.
 
 ## N01 • Preserve acceptance independently of the plan
 
@@ -92,3 +92,29 @@ Each record describes the choice, rationale and alternative, owner, trigger, mec
 **When** — After comparable labeled outcomes exist.  
 **How** — Preserve holdout separation, compare matched workloads, record harm by subgroup, version policies and retain rollback.  
 **Review** — A lower cost accompanied by unacceptable false passes blocks promotion. Revisit automated tuning only with explicit risk thresholds and oversight.
+
+## Pattern selection
+
+G0.2 · Review B · 23 December 2026 · Both proposed. These records refine the choices in N02–N06 and preserve the current acceptance and authorization rules. See the [pattern catalog](07-ai-design-patterns.md#pattern-catalog).
+
+### N11 • Admit additional intelligence on evidence
+
+**What** — Require a stated risk or diagnosed deficiency, an eligible strategy that can address it and an independent acceptance path before increasing inference cost.  
+**Why** — A fixed strongest model wastes exact opportunities. A universal cheap-first cascade risks extra calls and false passes. S13–S16 distinguish predictive selection, escalation after observation and additional computation. All depend on the task and the reliability of the check.  
+**Where** — The evaluator records findings, the allocator compares strategies and the controller authorizes expenditure. A worker may request escalation.  
+**When** — On initial selection or a bounded reattempt, including planning and synthesis. Missing source, revoked authority and uncertain external effects require separate handling.  
+**How** — Record the obligation, prior finding or initial risk, rejected options, proposed change, required evidence, remaining capacity and stop condition. Preserve final-check capacity. Verify against the same criterion and stop when another attempt would repeat the same unsupported assumption.  
+**Trade-off** — Independent checks and conservative rules can block useful work. Record false rejections alongside false acceptances.  
+**Review** — A missing causal record must never cause a model upgrade by itself. Reopen thresholds and learned ranking after matched evidence for H2–H4 and H6. D4 is still open. Applies to P10–P15, P17–P20 and P25, with R03, R05, R06 and R08.
+
+### N12 • Separate parallel work from delegated authority
+
+**What** — Use a single logical controller and independently checkable tasks. Permit parallel workers on accepted inputs. Defer autonomous peer delegation, debate and multi-model aggregation.  
+**Why** — Parallel function scheduling can remove unnecessary waits. Additional decision makers introduce context transfer and reconciliation costs. S04–S06 and S21–S23 address different coordination problems.  
+**Where** — The planner proposes partitions. The validator protects coverage and permissions. The scheduler controls release. The assembler resolves outputs against the original goal.  
+**When** — Split for meaningful independence, access boundaries or separately verifiable expertise. Prefer one coherent task for tightly coupled judgment.  
+**How** — Bind typed inputs and checks per node. Reject parallel operations with conflicting effects. Revalidate any proposed child plan. Start a dependent task only after all its required inputs are accepted under the current revision.  
+**Trade-off** — Central coordination can add delay. A distributed implementation may still preserve one logical decision owner.  
+**Review** — A rejected ledger input must prevent comparison while an unaffected branch remains reusable. Reopen if D2 permits delegated planning or if H1 and H5 demonstrate a benefit under equal budgets. Applies to P03–P09, P21–P26, with R02, R04, R07 and R08.
+
+The review examples are proposed acceptance criteria. No test or benchmark was conducted.
