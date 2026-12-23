@@ -15,6 +15,12 @@ The Adaptive AI Execution Engine (AAEE) aims to allocate **the minimum sufficien
 
 **The unit of success is one accepted objective.** The requester receives the actual deliverable, the evidence needed to assess it and a clear account of any limitations.
 
+## Product vision at a glance
+
+[![AAEE product vision. The left branches cover the user objective, planning, intelligence allocation and bounded execution. The right branches cover verification, recovery, delivery and learning.](diagrams/04-product-vision.svg)](diagrams/04-product-vision.svg)
+
+[Open the editable SVG](diagrams/04-product-vision.svg) · [Review the two open decisions](#decisions-for-this-review)
+
 ## What the requester experiences
 
 Consider two requests using the same inputs. A contains 40 and 60. B contains 40 and 75. The only note says the second entry was revised.

@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title description">
+<title id="title">Adaptive AI Execution Engine — Product vision v0.2</title>
+<desc id="description">A mind map of the general-purpose engine. The left branches cover the user objective, task planning, intelligence allocation and bounded execution. The right branches cover verification, recovery, delivery and learning. All are proposed design responsibilities.</desc>
+<style>
+text { font-family: Arial, "Liberation Sans", sans-serif; fill: #152A40; }
+.title {font-size:36px;font-weight:700;letter-spacing:0.6px}
+.sub {font-size:21px;fill:#4C6176}
+.branch {font-size:25px;font-weight:700}
+.item {font-size:21px}
+.small {font-size:17px;font-weight:700;letter-spacing:2px}
+</style>
+<rect width="1920" height="1080" fill="#FAFBFD"/>
+<g text-anchor="middle" id="heading">
+<text x="960" y="49" class="title">Adaptive AI Execution Engine</text>
+<text x="960" y="83" class="sub">Product vision  •  v0.2  •  Draft for review</text>
+</g>
+<g id="objective">
+<path fill="none" stroke="#245F9B" stroke-width="3.6" d="M729 210 C771 210 757 439 792 439"/>
+<path fill="none" stroke="#245F9B" stroke-width="2" d="M493 210H474 M474 135v150 M474 135H454 M474 185H454 M474 235H454 M474 285H454"/>
+<rect x="493" y="147" width="236" height="126" rx="16" fill="#DFECFA" stroke="#245F9B" stroke-width="2.5"/>
+<g text-anchor="middle" transform="translate(611 210)">
+<path transform="translate(0 -31) scale(0.88)" fill="none" stroke="#245F9B" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M-16 0a16 16 0 1 0 16-16M-8 0a8 8 0 1 0 8-8M0 0l15-15m0 0h-8m8 0v8"/>
+<text y="11" class="branch">User</text>
+<text y="40" class="branch">objective</text>
+</g>
+<rect x="34" y="113" width="420" height="44" rx="8" fill="#EDF4FC" stroke="#245F9B" stroke-opacity=".23"/>
+<text x="49" y="142" class="item">Describe the desired outcome</text>
+<rect x="34" y="163" width="420" height="44" rx="8" fill="#EDF4FC" stroke="#245F9B" stroke-opacity=".23"/>
+<text x="49" y="192" class="item">Supply inputs and constraints</text>
+<rect x="34" y="213" width="420" height="44" rx="8" fill="#EDF4FC" stroke="#245F9B" stroke-opacity=".23"/>
+<text x="49" y="242" class="item">Specify the delivery format</text>
+<rect x="34" y="263" width="420" height="44" rx="8" fill="#EDF4FC" stroke="#245F9B" stroke-opacity=".23"/>
+<text x="49" y="292" class="item">Define what counts as success</text>
+</g>
+<g id="planning">
+<path fill="none" stroke="#245F9B" stroke-width="3.6" d="M729 428 C771 428 757 504 792 504"/>
+<path fill="none" stroke="#245F9B" stroke-width="2" d="M493 428H474 M474 353v150 M474 353H454 M474 403H454 M474 453H454 M474 503H454"/>
+<rect x="493" y="365" width="236" height="126" rx="16" fill="#DFECFA" stroke="#245F9B" stroke-width="2.5"/>
+<g text-anchor="middle" transform="translate(611 428)">
+<path transform="translate(0 -31) scale(0.88)" fill="none" stroke="#245F9B" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M-6-16h12v10H-6zM0-6V1M-13 6V1h26v5M-18 6h10v10h-10zM8 6h10v10H8z"/>
+<text y="11" class="branch">Task</text>
+<text y="40" class="branch">planning</text>
+</g>
+<rect x="34" y="331" width="420" height="44" rx="8" fill="#EDF4FC" stroke="#245F9B" stroke-opacity=".23"/>
+<text x="49" y="360" class="item">Keep simple work in one task</text>
+<rect x="34" y="381" width="420" height="44" rx="8" fill="#EDF4FC" stroke="#245F9B" stroke-opacity=".23"/>
+<text x="49" y="410" class="item">Split work where it adds value</text>
+<rect x="34" y="431" width="420" height="44" rx="8" fill="#EDF4FC" stroke="#245F9B" stroke-opacity=".23"/>
+<text x="49" y="460" class="item">Map dependencies and inputs</text>
+<rect x="34" y="481" width="420" height="44" rx="8" fill="#EDF4FC" stroke="#245F9B" stroke-opacity=".23"/>
+<text x="49" y="510" class="item">Run independent tasks in parallel</text>
+</g>
+<g id="allocation">
+<path fill="none" stroke="#6A4BA3" stroke-width="3.6" d="M729 646 C771 646 757 570 792 570"/>
+<path fill="none" stroke="#6A4BA3" stroke-width="2" d="M493 646H474 M474 571v150 M474 571H454 M474 621H454 M474 671H454 M474 721H454"/>
+<rect x="493" y="583" width="236" height="126" rx="16" fill="#EDE7FA" stroke="#6A4BA3" stroke-width="2.5"/>
+<g text-anchor="middle" transform="translate(611 646)">
+<path transform="translate(0 -31) scale(0.88)" fill="none" stroke="#6A4BA3" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M-17-11h6m8 0h20M-17 0h20m8 0h6M-17 11h12m8 0h14M-11-11a4 4 0 1 0 8 0a4 4 0 1 0-8 0M3 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M-5 11a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+<text y="11" class="branch">Intelligence</text>
+<text y="40" class="branch">allocation</text>
+</g>
+<rect x="34" y="549" width="420" height="44" rx="8" fill="#F4F0FC" stroke="#6A4BA3" stroke-opacity=".23"/>
+<text x="49" y="578" class="item">Assess complexity, risk and context</text>
+<rect x="34" y="599" width="420" height="44" rx="8" fill="#F4F0FC" stroke="#6A4BA3" stroke-opacity=".23"/>
+<text x="49" y="628" class="item">Use exact methods when sufficient</text>
+<rect x="34" y="649" width="420" height="44" rx="8" fill="#F4F0FC" stroke="#6A4BA3" stroke-opacity=".23"/>
+<text x="49" y="678" class="item">Match the model to the subtask</text>
+<rect x="34" y="699" width="420" height="44" rx="8" fill="#F4F0FC" stroke="#6A4BA3" stroke-opacity=".23"/>
+<text x="49" y="728" class="item">Choose supported reasoning effort</text>
+</g>
+<g id="execution">
+<path fill="none" stroke="#08776F" stroke-width="3.6" d="M729 864 C771 864 757 635 792 635"/>
+<path fill="none" stroke="#08776F" stroke-width="2" d="M493 864H474 M474 789v150 M474 789H454 M474 839H454 M474 889H454 M474 939H454"/>
+<rect x="493" y="801" width="236" height="126" rx="16" fill="#D9F1EF" stroke="#08776F" stroke-width="2.5"/>
+<g text-anchor="middle" transform="translate(611 864)">
+<path transform="translate(0 -31) scale(0.88)" fill="none" stroke="#08776F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M0-17L15-11V-1Q15 10 0 18Q-15 10-15-1V-11Z M-7 0l5 5 10-11"/>
+<text y="11" class="branch">Bounded</text>
+<text y="40" class="branch">execution</text>
+</g>
+<rect x="34" y="767" width="420" height="44" rx="8" fill="#E9F6F4" stroke="#08776F" stroke-opacity=".23"/>
+<text x="49" y="796" class="item">Use approved tools and data</text>
+<rect x="34" y="817" width="420" height="44" rx="8" fill="#E9F6F4" stroke="#08776F" stroke-opacity=".23"/>
+<text x="49" y="846" class="item">Respect budgets and deadlines</text>
+<rect x="34" y="867" width="420" height="44" rx="8" fill="#E9F6F4" stroke="#08776F" stroke-opacity=".23"/>
+<text x="49" y="896" class="item">Let workers adapt within their task</text>
+<rect x="34" y="917" width="420" height="44" rx="8" fill="#E9F6F4" stroke="#08776F" stroke-opacity=".23"/>
+<text x="49" y="946" class="item">Check plan changes centrally</text>
+</g>
+<g id="verification">
+<path fill="none" stroke="#26734C" stroke-width="3.6" d="M1191 210 C1149 210 1163 439 1128 439"/>
+<path fill="none" stroke="#26734C" stroke-width="2" d="M1427 210H1446 M1446 135v150 M1446 135H1466 M1446 185H1466 M1446 235H1466 M1446 285H1466"/>
+<rect x="1191" y="147" width="236" height="126" rx="16" fill="#DCF0E4" stroke="#26734C" stroke-width="2.5"/>
+<g text-anchor="middle" transform="translate(1309 210)">
+<path transform="translate(0 -31) scale(0.88)" fill="none" stroke="#26734C" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M10-12A14 14 0 1 0 11 9L18 16M-9-1l6 6 16-18"/>
+<text y="11" class="branch">Review and</text>
+<text y="40" class="branch">verification</text>
+</g>
+<rect x="1466" y="113" width="420" height="44" rx="8" fill="#ECF7F0" stroke="#26734C" stroke-opacity=".23"/>
+<text x="1481" y="142" class="item">Check each result against evidence</text>
+<rect x="1466" y="163" width="420" height="44" rx="8" fill="#ECF7F0" stroke="#26734C" stroke-opacity=".23"/>
+<text x="1481" y="192" class="item">Flag uncertainty and missing facts</text>
+<rect x="1466" y="213" width="420" height="44" rx="8" fill="#ECF7F0" stroke="#26734C" stroke-opacity=".23"/>
+<text x="1481" y="242" class="item">Verify the assembled output</text>
+<rect x="1466" y="263" width="420" height="44" rx="8" fill="#ECF7F0" stroke="#26734C" stroke-opacity=".23"/>
+<text x="1481" y="292" class="item">Recheck the original requirements</text>
+</g>
+<g id="adaptation">
+<path fill="none" stroke="#A54C19" stroke-width="3.6" d="M1191 428 C1149 428 1163 504 1128 504"/>
+<path fill="none" stroke="#A54C19" stroke-width="2" d="M1427 428H1446 M1446 353v150 M1446 353H1466 M1446 403H1466 M1446 453H1466 M1446 503H1466"/>
+<rect x="1191" y="365" width="236" height="126" rx="16" fill="#FCE9D8" stroke="#A54C19" stroke-width="2.5"/>
+<g text-anchor="middle" transform="translate(1309 428)">
+<path transform="translate(0 -31) scale(0.88)" fill="none" stroke="#A54C19" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M-14-4A15 15 0 0 1 14-6L15-14M14-6L6-7M14 4A15 15 0 0 1-14 6L-15 14M-14 6L-6 7"/>
+<text y="11" class="branch">Adaptive</text>
+<text y="40" class="branch">recovery</text>
+</g>
+<rect x="1466" y="331" width="420" height="44" rx="8" fill="#FFF4E9" stroke="#A54C19" stroke-opacity=".23"/>
+<text x="1481" y="360" class="item">Identify the cause of failure</text>
+<rect x="1466" y="381" width="420" height="44" rx="8" fill="#FFF4E9" stroke="#A54C19" stroke-opacity=".23"/>
+<text x="1481" y="410" class="item">Seek missing inputs or permission</text>
+<rect x="1466" y="431" width="420" height="44" rx="8" fill="#FFF4E9" stroke="#A54C19" stroke-opacity=".23"/>
+<text x="1481" y="460" class="item">Repair, reallocate or replan</text>
+<rect x="1466" y="481" width="420" height="44" rx="8" fill="#FFF4E9" stroke="#A54C19" stroke-opacity=".23"/>
+<text x="1481" y="510" class="item">Stop when no safe option remains</text>
+</g>
+<g id="delivery">
+<path fill="none" stroke="#26734C" stroke-width="3.6" d="M1191 646 C1149 646 1163 570 1128 570"/>
+<path fill="none" stroke="#26734C" stroke-width="2" d="M1427 646H1446 M1446 571v150 M1446 571H1466 M1446 621H1466 M1446 671H1466 M1446 721H1466"/>
+<rect x="1191" y="583" width="236" height="126" rx="16" fill="#DCF0E4" stroke="#26734C" stroke-width="2.5"/>
+<g text-anchor="middle" transform="translate(1309 646)">
+<path transform="translate(0 -31) scale(0.88)" fill="none" stroke="#26734C" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M-13-17h17l9 9v25h-26zM4-17v9h9M-6-1h12M-6 7h8"/>
+<text y="11" class="branch">Delivery and</text>
+<text y="40" class="branch">acceptance</text>
+</g>
+<rect x="1466" y="549" width="420" height="44" rx="8" fill="#ECF7F0" stroke="#26734C" stroke-opacity=".23"/>
+<text x="1481" y="578" class="item">Return the requested deliverable</text>
+<rect x="1466" y="599" width="420" height="44" rx="8" fill="#ECF7F0" stroke="#26734C" stroke-opacity=".23"/>
+<text x="1481" y="628" class="item">Show evidence and limitations</text>
+<rect x="1466" y="649" width="420" height="44" rx="8" fill="#ECF7F0" stroke="#26734C" stroke-opacity=".23"/>
+<text x="1481" y="678" class="item">Label authorized partial results</text>
+<rect x="1466" y="699" width="420" height="44" rx="8" fill="#ECF7F0" stroke="#26734C" stroke-opacity=".23"/>
+<text x="1481" y="728" class="item">Explain any unresolved work</text>
+</g>
+<g id="learning">
+<path fill="none" stroke="#6A4BA3" stroke-width="3.6" d="M1191 864 C1149 864 1163 635 1128 635"/>
+<path fill="none" stroke="#6A4BA3" stroke-width="2" d="M1427 864H1446 M1446 789v150 M1446 789H1466 M1446 839H1466 M1446 889H1466 M1446 939H1466"/>
+<rect x="1191" y="801" width="236" height="126" rx="16" fill="#EDE7FA" stroke="#6A4BA3" stroke-width="2.5"/>
+<g text-anchor="middle" transform="translate(1309 864)">
+<path transform="translate(0 -31) scale(0.88)" fill="none" stroke="#6A4BA3" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M-16-16v32h32M-10 8V3M0 8V-2M10 8V-7M-10-5l10-6 7 1 9-8"/>
+<text y="11" class="branch">Learning and</text>
+<text y="40" class="branch">improvement</text>
+</g>
+<rect x="1466" y="767" width="420" height="44" rx="8" fill="#F4F0FC" stroke="#6A4BA3" stroke-opacity=".23"/>
+<text x="1481" y="796" class="item">Measure cost per accepted goal</text>
+<rect x="1466" y="817" width="420" height="44" rx="8" fill="#F4F0FC" stroke="#6A4BA3" stroke-opacity=".23"/>
+<text x="1481" y="846" class="item">Track errors, delays and rework</text>
+<rect x="1466" y="867" width="420" height="44" rx="8" fill="#F4F0FC" stroke="#6A4BA3" stroke-opacity=".23"/>
+<text x="1481" y="896" class="item">Compare policies on fresh cases</text>
+<rect x="1466" y="917" width="420" height="44" rx="8" fill="#F4F0FC" stroke="#6A4BA3" stroke-opacity=".23"/>
+<text x="1481" y="946" class="item">Review changes before adoption</text>
+</g>
+<g id="central-vision" text-anchor="middle" transform="translate(960 537)">
+<rect x="-168" y="-161" width="336" height="322" rx="24" fill="white" stroke="#193850" stroke-width="3"/>
+<text y="-103" style="font-size:46px;font-weight:700;letter-spacing:2px">AAEE</text>
+<text y="-62" class="branch">General-purpose</text>
+<text y="-32" class="branch">adaptive execution</text>
+<path stroke="#BAC8D6" stroke-width="1.6" d="M-133-11h266"/>
+<text y="24" class="item">Understand the goal</text>
+<path d="M0 34v15m-6-6 6 6 6-6M0 87v15m-6-6 6 6 6-6" fill="none" stroke="#677D91" stroke-width="2"/>
+<text y="77" class="item">Allocate intelligence</text>
+<text y="132" style="font-size:22px;font-weight:700;fill:#176746">Verify and deliver</text>
+</g>
+<g id="review" text-anchor="middle">
+<path stroke="#CCD6E1" stroke-width="1.5" d="M34 983H1886"/>
+<text class="small" y="1016" x="960" style="fill:#4C6176">OPEN FOR REVIEW</text>
+<text y="1054" x="960" style="font-size:24px;font-weight:700">What counts as success?   <tspan style="fill:#8296A9">  •  </tspan>   Which decisions may a worker make independently?</text>
+</g>
+</svg>

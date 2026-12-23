@@ -10,7 +10,7 @@ This repository's `main` branch is the source of truth for the neutral design. A
 
 ![From user objective to verified output](docs/diagrams/01-engine.svg)
 
-[Execution overview](docs/diagrams/01-engine.svg) · [Intelligence allocation](docs/diagrams/02-allocate.svg) · [Design review loop](docs/diagrams/03-review.svg) · [Detailed architecture diagrams](docs/04-architecture.md)
+[Product vision mind map](docs/diagrams/04-product-vision.svg) · [Execution overview](docs/diagrams/01-engine.svg) · [Intelligence allocation](docs/diagrams/02-allocate.svg) · [Design review loop](docs/diagrams/03-review.svg) · [Detailed architecture diagrams](docs/04-architecture.md)
 
 ## Start here
 
